@@ -2,6 +2,12 @@
 
 function calculateTotalPrice() {
   // เริ่มเขียนโค้ดตรงนี้
+  let arr = arguments[0];
+  let total = 0;
+  for (let num of arr) {
+    total += num.price * num.quantity;
+  }
+  return total;
 }
 
 // ตัวอย่างการใช้งาน

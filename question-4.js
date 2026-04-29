@@ -2,6 +2,18 @@
 
 function calculateShippingCost() {
   // เริ่มเขียนโค้ดที่นี่
+  /* if (arguments[0] > 4000) {
+    return "Shipping is free.";
+  } else if (arguments[0] > 2000) {
+    return "Shipping cost is 250 Baht.";
+  } else {
+    return "Shipping cost is 500 Baht.";
+  } */
+  return arguments[0] > 4000
+    ? "Shipping is free."
+    : arguments[0] > 2000
+      ? "Shipping cost is 250 Baht."
+      : "Shipping cost is 500 Baht.";
 }
 
 // ตัวอย่างการใช้งาน

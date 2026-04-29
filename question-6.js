@@ -2,6 +2,8 @@
 
 function filterInStockProducts(products) {
   // เริ่มเขียนโค้ดตรงนี้
+  const avalible = products.filter((friut) => friut.quantity > 0);
+  return avalible;
 }
 
 // ตัวอย่างการใช้งาน
